@@ -1,0 +1,128 @@
+<!-- Language: HTML5 with inline CSS -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Étudiant - ISIG Goma</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #333;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #4CAF50;
+        }
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .skill, .project {
+            background-color: white;
+            padding: 15px;
+            flex: 1 1 calc(33% - 30px);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Jean Mukasa</h1>
+    <p>Étudiant à l'ISIG Goma - Passionné par la programmation</p>
+</header>
+
+<nav>
+    <a href="#about">À propos</a>
+    <a href="#skills">Compétences</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>À propos de moi</h2>
+    <p>Je suis étudiant en informatique à l'ISIG Goma. Passionné par le développement logiciel et les nouvelles technologies, j'aime créer des applications web et explorer différents langages de programmation comme Python, JavaScript et Java.</p>
+</section>
+
+<section id="skills">
+    <h2>Compétences</h2>
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">HTML/CSS</div>
+        <div class="skill">Java</div>
+        <div class="skill">SQL / Bases de données</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projets</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Site Web Personnel</h3>
+            <p>Création d’un site web interactif pour partager mes projets et expériences.</p>
+        </div>
+        <div class="project">
+            <h3>Application de Gestion des Étudiants</h3>
+            <p>Une application développée en Java pour gérer les informations des étudiants.</p>
+        </div>
+        <div class="project">
+            <h3>Script Automatisation Python</h3>
+            <p>Script Python pour automatiser certaines tâches de traitement de données.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email : jean.mukasa@example.com</p>
+    <p>LinkedIn : <a href="#">linkedin.com/in/jeanmukasa</a></p>
+    <p>GitHub : <a href="#">github.com/jeanmukasa</a></p>
+</section>
+
+<footer>
+    <p>© 2025 Jean Mukasa | Portfolio Étudiant ISIG Goma</p>
+</footer>
+
+</body>
+</html>
